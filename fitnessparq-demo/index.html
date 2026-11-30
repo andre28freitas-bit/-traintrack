@@ -73,13 +73,21 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 .experience-head .mini,.trust .mini{color:#139e88;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
 .experience-head h3,.trust h3{font-size:clamp(40px,5vw,68px);letter-spacing:-.055em;line-height:.95;color:var(--navy);margin:12px 0 16px}
 .experience-head p,.trust-intro{color:var(--muted);font-size:18px;line-height:1.6;max-width:780px;margin:0 auto}
-.experience-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:auto}
+.experience-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;max-width:1180px;margin:auto}
 .exp-card{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff;padding:28px;min-height:250px}
 .exp-icon{width:52px;height:52px;border-radius:16px;background:#e9fbf6;color:#0a9f89;display:grid;place-items:center;font-size:24px;font-weight:900;margin-bottom:26px}
 .exp-card h4{font-size:24px;color:var(--navy);letter-spacing:-.035em;margin-bottom:10px}
 .exp-card p{color:var(--muted);line-height:1.58;font-size:15px}
 .exp-card strong{display:block;color:#263a62;margin-top:18px;font-size:13px}
 .exp-card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-55px;bottom:-60px;background:rgba(22,217,186,.08)}
+
+
+.proof-strip{padding:28px clamp(20px,6vw,90px);background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof-grid{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.proof-item{padding:10px 24px;text-align:center;border-right:1px solid var(--line)}
+.proof-item:last-child{border-right:0}
+.proof-item b{display:block;color:var(--navy);font-size:clamp(25px,3vw,38px);letter-spacing:-.05em}
+.proof-item span{display:block;margin-top:3px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.04em}
 
 .trust{padding:100px clamp(20px,6vw,90px);background:#07163d;color:#fff}
 .trust-wrap{max-width:1120px;margin:auto;display:grid;grid-template-columns:.95fr 1.05fr;gap:54px;align-items:center}
@@ -102,7 +110,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   .sim-stick:after{background:linear-gradient(180deg,rgba(5,18,49,.03) 24%,rgba(5,18,49,.16) 48%,rgba(5,18,49,.93) 70%,#051231 100%)}
   .simulator{top:25px;right:0;left:0;transform:none;width:100%;height:53%;padding:0 10px}.sim-orbit{width:52%}.metric-panel{right:12px;top:24%;width:128px}.metric-chip{padding:8px 9px}.metric-chip b{font-size:14px}
   .copy{left:22px;right:22px;top:auto;bottom:26px;transform:none;width:auto;height:320px}.step{top:auto;bottom:0}.step h1,.step h2{font-size:clamp(42px,12vw,58px);margin:12px 0 12px}.step p{font-size:15.5px}.points{margin-top:15px;gap:7px}.point{font-size:12.5px}.scroll-hint{margin-top:17px}
-  .rail{right:auto;left:22px;top:17px;transform:none;display:flex;gap:15px}.rail li{font-size:0;gap:0}.mode-pill{right:14px;top:12px}.experience-grid,.trust-badges,.cards{grid-template-columns:1fr}.trust-wrap{grid-template-columns:1fr;gap:34px}.final{grid-template-columns:1fr}
+  .rail{right:auto;left:22px;top:17px;transform:none;display:flex;gap:15px}.rail li{font-size:0;gap:0}.mode-pill{right:14px;top:12px}.experience-grid,.trust-badges,.cards,.proof-grid{grid-template-columns:1fr}.proof-item{border-right:0;border-bottom:1px solid var(--line);padding:16px}.proof-item:last-child{border-bottom:0}.trust-wrap{grid-template-columns:1fr;gap:34px}.final{grid-template-columns:1fr}
 }
 @media(max-width:520px){
   header{height:64px;padding:0 14px}.brand{font-size:16px}.brand svg{width:34px;height:34px}.nav-cta{min-height:40px;padding:0 12px;font-size:12px}
@@ -222,11 +230,20 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 </section>
 
 
+
+<section class="proof-strip" aria-label="Experiência e formatos de treino">
+  <div class="proof-grid">
+    <div class="proof-item"><b>+8 anos</b><span>de experiência na área</span></div>
+    <div class="proof-item"><b>Resultados</b><span>comprovados ao longo do acompanhamento</span></div>
+    <div class="proof-item"><b>1 ou 2 pessoas</b><span>treino individual ou em dupla</span></div>
+  </div>
+</section>
+
 <section class="experience" id="experiencia">
   <div class="experience-head">
     <div class="mini">O treino adapta-se à tua vida</div>
     <h3>Treina onde te sentes melhor.</h3>
-    <p>Não tens de adaptar a tua rotina ao treino. O treino adapta-se a ti — em casa, ao ar livre e sempre com acompanhamento próximo.</p>
+    <p>Não tens de adaptar a tua rotina ao treino. O treino adapta-se a ti — em casa, ao ar livre, individualmente ou em dupla, sempre com acompanhamento próximo.</p>
   </div>
   <div class="experience-grid">
     <article class="exp-card">
@@ -242,9 +259,15 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <strong>Liberdade para treinar fora de quatro paredes.</strong>
     </article>
     <article class="exp-card">
+      <div class="exp-icon">1+1</div>
+      <h4>Individual ou em dupla</h4>
+      <p>Podes treinar sozinho ou com outra pessoa — parceiro, amigo, irmão, familiar ou colega. O importante é que o treino continue adaptado a quem está à frente do profissional.</p>
+      <strong>Mais flexibilidade sem perder personalização.</strong>
+    </article>
+    <article class="exp-card">
       <div class="exp-icon">1:1</div>
       <h4>Acompanhamento próximo</h4>
-      <p>Cada sessão é acompanhada, corrigida e adaptada ao que estás a sentir naquele dia. Não és mais uma pessoa num plano genérico.</p>
+      <p>Cada sessão é acompanhada, corrigida e adaptada ao que estás a sentir naquele dia. Mesmo em dupla, o acompanhamento continua próximo e ajustado a cada pessoa.</p>
       <strong>Mais atenção, mais segurança, melhor progressão.</strong>
     </article>
   </div>
@@ -254,14 +277,16 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   <div class="trust-wrap">
     <div>
       <div class="mini">Conhecimento + acompanhamento</div>
-      <h3>Treino acompanhado por um <span>profissional qualificado.</span></h3>
-      <p class="trust-intro">Por trás de cada exercício há avaliação, conhecimento e decisão. O objetivo é treinar de forma adequada ao teu nível, histórico e capacidade atual.</p>
-      <div class="trust-note">A formação não termina no diploma: atualização e formação contínua fazem parte da forma como o acompanhamento é pensado.</div>
+      <h3>Mais de 8 anos de <span>experiência profissional.</span></h3>
+      <p class="trust-intro">Experiência acumulada ao longo de mais de oito anos, com resultados comprovados e acompanhamento de pessoas com diferentes objetivos, idades e níveis de condição física.</p>
+      <div class="trust-note">Experiência prática e formação caminham juntas: ensino superior, formação contínua e mais de oito anos de acompanhamento no terreno.</div>
     </div>
     <div class="trust-badges">
       <article class="trust-card"><small>Base profissional</small><b>Formação de ensino superior</b><p>Conhecimento estruturado nas áreas do exercício, movimento e acompanhamento físico.</p></article>
       <article class="trust-card"><small>Atualização contínua</small><b>Formações complementares</b><p>Aprendizagem contínua para acompanhar novas abordagens, técnicas e boas práticas.</p></article>
-      <article class="trust-card"><small>Na prática</small><b>Acompanhamento individual</b><p>Correção de execução, adaptação da sessão e progressão de acordo com a resposta de cada pessoa.</p></article>
+      <article class="trust-card"><small>Experiência</small><b>+8 anos na área</b><p>Anos de acompanhamento prático com diferentes perfis, necessidades e objetivos.</p></article>
+      <article class="trust-card"><small>Resultados</small><b>Resultados comprovados</b><p>Progressos construídos através de acompanhamento consistente, avaliação e adaptação ao longo do tempo.</p></article>
+      <article class="trust-card"><small>Na prática</small><b>Acompanhamento personalizado</b><p>Correção de execução, adaptação da sessão e progressão de acordo com a resposta de cada pessoa — individualmente ou em dupla.</p></article>
       <article class="trust-card"><small>O foco</small><b>Saúde, capacidade e autonomia</b><p>Treinar para viver melhor, com objetivos que vão muito além da estética ou do peso.</p></article>
     </div>
   </div>
