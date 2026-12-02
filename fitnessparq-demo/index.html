@@ -150,6 +150,36 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 .after h3{font-size:clamp(40px,5vw,68px);letter-spacing:-.055em;line-height:.95;color:var(--navy);margin:12px 0 16px}.after-head p{color:var(--muted);font-size:18px;line-height:1.6}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:auto}.card{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--soft)}.card b{display:block;color:var(--navy);font-size:21px;margin-bottom:7px}.card p{color:var(--muted);line-height:1.55}
 
+
+.eval-modal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:24px}
+.eval-modal.open{display:flex}
+.eval-backdrop{position:absolute;inset:0;background:rgba(5,6,56,.68);backdrop-filter:blur(8px)}
+.eval-panel{position:relative;z-index:2;width:min(560px,100%);max-height:min(760px,calc(100svh - 32px));overflow:auto;border-radius:24px;background:#fff;box-shadow:0 30px 90px rgba(5,6,93,.3);padding:30px}
+.eval-close{position:absolute;right:16px;top:16px;width:38px;height:38px;border:0;border-radius:50%;background:#f0f2fb;color:var(--blue);font-size:22px;display:grid;place-items:center;cursor:pointer}
+.eval-kicker{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#139e88;font-weight:900}
+.eval-panel h3{margin:8px 46px 8px 0;color:var(--navy);font-size:clamp(30px,5vw,42px);line-height:1;letter-spacing:-.05em}
+.eval-intro{color:var(--muted);font-size:14px;line-height:1.55;margin-bottom:22px}
+.eval-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.eval-field{display:flex;flex-direction:column;gap:7px}.eval-field.full{grid-column:1/-1}
+.eval-field label{font-size:11px;font-weight:850;color:#35415f}
+.eval-field label span{font-weight:600;color:#8a93ad}
+.eval-field input,.eval-field select{width:100%;height:48px;border:1px solid var(--line);border-radius:12px;padding:0 13px;background:#fff;color:var(--ink);font:inherit;font-size:14px;outline:none}
+.eval-field input:focus,.eval-field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(9,10,141,.08)}
+.eval-honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.eval-submit{grid-column:1/-1;min-height:50px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-size:13px;font-weight:950;cursor:pointer;margin-top:3px}
+.eval-submit[disabled]{opacity:.65;cursor:wait}
+.eval-error{grid-column:1/-1;display:none;padding:10px 12px;border-radius:10px;background:#fff0f0;color:#a52a2a;font-size:12px;line-height:1.4}
+.eval-error.show{display:block}
+.eval-note{grid-column:1/-1;color:#8a93ad;font-size:10.5px;line-height:1.45}
+.eval-success{display:none;text-align:center;padding:24px 4px 4px}
+.eval-success.show{display:block}.eval-form.hide{display:none}
+.success-icon{width:58px;height:58px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center;background:#e8fbf6;color:#0a9f89;font-size:28px;font-weight:950}
+.eval-success h4{font-size:28px;color:var(--navy);letter-spacing:-.04em;margin-bottom:8px}.eval-success p{color:var(--muted);font-size:14px;line-height:1.55}
+.eval-success-actions{display:flex;gap:9px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.eval-success-actions a{min-height:44px;padding:0 15px;border-radius:11px;display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:900}
+.eval-success-actions .wa{background:#25D366;color:#fff}.eval-success-actions .call{background:var(--blue);color:#fff}
+body.modal-open{overflow:hidden}
+
 .sticky-cta{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:80;width:min(760px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 10px 10px 18px;border-radius:17px;background:rgba(5,6,93,.96);color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:0 14px 40px rgba(5,6,93,.28);backdrop-filter:blur(14px)}
 .sticky-cta-copy{display:flex;flex-direction:column;min-width:0}
 .sticky-cta-copy small{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#9eb0e5;font-weight:850}
@@ -173,6 +203,8 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   .rail{right:auto;left:22px;top:17px;transform:none;display:flex;gap:15px}.rail li{font-size:0;gap:0}.mode-pill{right:14px;top:12px}.experience-grid,.trust-badges,.cards,.proof-grid,.how-steps,.testimonial-grid,.media-grid{grid-template-columns:1fr}.proof-item{border-right:0;border-bottom:1px solid var(--line);padding:16px}.proof-item:last-child{border-bottom:0}.trust-wrap{grid-template-columns:1fr;gap:34px}.how-step:not(:last-child):after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}.media-slot,.media-slot:nth-child(2),.media-slot:nth-child(3){min-height:220px}.final{grid-template-columns:1fr}
 }
 @media(max-width:520px){
+  .eval-modal{align-items:flex-end;padding:0}.eval-panel{width:100%;max-height:88svh;border-radius:22px 22px 0 0;padding:24px 18px calc(22px + env(safe-area-inset-bottom))}.eval-form{grid-template-columns:1fr;gap:12px}.eval-field.full,.eval-submit,.eval-error,.eval-note{grid-column:1}.eval-panel h3{font-size:34px}.eval-intro{margin-bottom:18px}
+
   body{padding-bottom:68px}
   header{height:64px;padding:0 14px}.brand-media{width:40px;height:40px;flex-basis:40px;border-radius:11px}.brand-wordmark{font-size:20px}.nav-cta{min-height:40px;padding:0 12px;font-size:12px}
   .sim-stick{top:64px;height:calc(100svh - 64px);padding-bottom:64px}.sim{height:580vh}.simulator{height:45%;top:26px}.sim-orbit{width:56%}.metric-panel{top:27%;right:8px;width:108px;gap:7px}.metric-chip{padding:7px 8px}.metric-chip small{font-size:7px}.metric-chip b{font-size:12px}
@@ -198,7 +230,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
     <span class="brand-wordmark">ParQ <b>Go</b></span>
   </a>
   <nav><a href="#sim">Benefícios</a><a href="#experiencia">Onde treinas</a><a href="#metodo">Como funciona</a><a href="#testemunhos">Testemunhos</a><a href="#contacto">Contacto</a></nav>
-  <a class="nav-cta" href="#contacto">Marcar avaliação →</a>
+  <a class="nav-cta js-open-eval" href="#avaliacao" data-intent="header">Marcar avaliação →</a>
 </header>
 
 <section class="sim" id="sim">
@@ -318,28 +350,28 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <h4>Ao domicílio</h4>
       <p>Treino no conforto da tua casa, sem deslocações e com um plano pensado para o espaço e material que tens disponível.</p>
       <strong>Mais conveniência. Menos barreiras para treinar.</strong>
-      <a class="exp-cta" href="#contacto">Quero treinar em casa →</a>
+      <a class="exp-cta js-open-eval" href="#avaliacao" data-intent="domicilio">Quero treinar em casa →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">↗</div>
       <h4>Ao ar livre</h4>
       <p>Parques, jardins e espaços exteriores podem ser o teu ginásio. Movimento, ar livre e variedade sem perder estrutura ou progressão.</p>
       <strong>Liberdade para treinar fora de quatro paredes.</strong>
-      <a class="exp-cta" href="#contacto">Quero treinar ao ar livre →</a>
+      <a class="exp-cta js-open-eval" href="#avaliacao" data-intent="outdoor">Quero treinar ao ar livre →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">1+1</div>
       <h4>Individual ou em dupla</h4>
       <p>Podes treinar sozinho ou com outra pessoa — parceiro, amigo, irmão, familiar ou colega. O importante é que o treino continue adaptado a quem está à frente do profissional.</p>
       <strong>Mais flexibilidade sem perder personalização.</strong>
-      <a class="exp-cta" href="#contacto">Quero treinar em dupla →</a>
+      <a class="exp-cta js-open-eval" href="#avaliacao" data-intent="dupla">Quero treinar em dupla →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">1:1</div>
       <h4>Acompanhamento próximo</h4>
       <p>Cada sessão é acompanhada, corrigida e adaptada ao que estás a sentir naquele dia. Mesmo em dupla, o acompanhamento continua próximo e ajustado a cada pessoa.</p>
       <strong>Mais atenção, mais segurança, melhor progressão.</strong>
-      <a class="exp-cta" href="#contacto">Quero começar →</a>
+      <a class="exp-cta js-open-eval" href="#avaliacao" data-intent="acompanhamento">Quero começar →</a>
     </article>
   </div>
 </section>
@@ -373,7 +405,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <h3>Mais de 8 anos de <span>experiência profissional.</span></h3>
       <p class="trust-intro">Experiência acumulada ao longo de mais de oito anos, com resultados comprovados e acompanhamento de pessoas com diferentes objetivos, idades e níveis de condição física.</p>
       <div class="trust-note">Experiência prática e formação caminham juntas: ensino superior, formação contínua e mais de oito anos de acompanhamento no terreno.</div>
-      <a class="trust-cta" href="#contacto">Começar com um PT qualificado →</a>
+      <a class="trust-cta js-open-eval" href="#avaliacao" data-intent="pt-qualificado">Começar com um PT qualificado →</a>
     </div>
     <div class="trust-badges">
       <article class="trust-card"><small>Base profissional</small><b>Formação de ensino superior</b><p>Conhecimento estruturado nas áreas do exercício, movimento e acompanhamento físico.</p></article>
@@ -409,7 +441,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <p>Construímos um plano de treino individualizado, progressivo e adaptado à tua vida, disponibilidade e objetivos.</p>
     </article>
   </div>
-  <div class="how-cta-wrap"><a class="how-cta" href="#contacto">Quero começar →</a></div>
+  <div class="how-cta-wrap"><a class="how-cta js-open-eval" href="#avaliacao" data-intent="como-funciona">Quero começar →</a></div>
 </section>
 
 <section class="testimonials" id="testemunhos">
@@ -436,8 +468,65 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 
 <section class="final" id="contacto">
   <div><h3>Começa por uma <span>avaliação.</span></h3><p>Deixa o teu contacto, percebe onde estás hoje e constrói um plano focado em força, saúde, autonomia e qualidade de vida.</p></div>
-  <a class="cta" href="mailto:fitnessparq@example.com?subject=Quero%20marcar%20uma%20avaliação">Marcar avaliação →</a>
+  <a class="cta js-open-eval" href="#avaliacao" data-intent="final">Marcar avaliação →</a>
 </section>
+
+<div class="eval-modal" id="avaliacao" aria-hidden="true">
+  <div class="eval-backdrop" data-close-eval></div>
+  <div class="eval-panel" role="dialog" aria-modal="true" aria-labelledby="evalTitle">
+    <button class="eval-close" type="button" aria-label="Fechar" data-close-eval>×</button>
+    <div class="eval-kicker">ParQ Go · Avaliação inicial</div>
+    <h3 id="evalTitle">Vamos perceber o teu ponto de partida.</h3>
+    <p class="eval-intro">Deixa os teus contactos. Entramos em contacto contigo para combinar a avaliação e perceber qual o acompanhamento mais adequado.</p>
+
+    <form class="eval-form" id="evalForm" novalidate>
+      <input class="eval-honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="started_at" id="evalStartedAt">
+      <input type="hidden" name="intent" id="evalIntent">
+
+      <div class="eval-field full">
+        <label for="evalName">Nome *</label>
+        <input id="evalName" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="O teu nome">
+      </div>
+      <div class="eval-field">
+        <label for="evalPhone">Telemóvel *</label>
+        <input id="evalPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="+351 9xx xxx xxx">
+      </div>
+      <div class="eval-field">
+        <label for="evalEmail">E-mail <span>(opcional)</span></label>
+        <input id="evalEmail" name="email" type="email" autocomplete="email" maxlength="254" placeholder="nome@email.pt">
+      </div>
+      <div class="eval-field">
+        <label for="evalPreference">Quando preferes ser contactado? <span>(opcional)</span></label>
+        <select id="evalPreference" name="contact_preference">
+          <option value="">Sem preferência</option>
+          <option value="manha">Manhã</option>
+          <option value="tarde">Tarde</option>
+          <option value="noite">Final do dia / noite</option>
+          <option value="indiferente">Indiferente</option>
+        </select>
+      </div>
+      <div class="eval-field">
+        <label for="evalDate">Data preferencial <span>(opcional)</span></label>
+        <input id="evalDate" name="preferred_date" type="date">
+      </div>
+
+      <div class="eval-error" id="evalError" role="alert"></div>
+      <button class="eval-submit" id="evalSubmit" type="submit">Pedir avaliação →</button>
+      <p class="eval-note">Ao enviar, autorizas a ParQ Go a contactar-te exclusivamente para dar seguimento ao teu pedido de avaliação.</p>
+    </form>
+
+    <div class="eval-success" id="evalSuccess">
+      <div class="success-icon">✓</div>
+      <h4>Pedido recebido.</h4>
+      <p>Obrigado. Vamos entrar em contacto contigo para combinar a avaliação.</p>
+      <div class="eval-success-actions">
+        <a class="wa" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Go%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20ajudar-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="call" href="tel:+351911720761">Ligar agora</a>
+      </div>
+    </div>
+  </div>
+</div>
 
 <a class="whatsapp-float" id="whatsappCta" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Go%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20ajudar-me%3F" target="_blank" rel="noopener" aria-label="Contactar a ParQ Go por WhatsApp" title="WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true">
@@ -455,7 +544,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79a15.46 15.46 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.49a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.02l-2.19 2.19Z"/></svg>
       Ligar
     </a>
-    <a class="sticky-book" href="#contacto">Marcar avaliação →</a>
+    <a class="sticky-book js-open-eval" href="#avaliacao" data-intent="sticky">Marcar avaliação →</a>
   </div>
 </div>
 
@@ -471,6 +560,97 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   const motionA=document.getElementById('motionA'),motionB=document.getElementById('motionB');
   const metric1=document.getElementById('metric1'),metric2=document.getElementById('metric2');
   const metricLabel1=document.getElementById('metricLabel1'),metricLabel2=document.getElementById('metricLabel2');
+  const evalModal=document.getElementById('avaliacao');
+  const evalForm=document.getElementById('evalForm');
+  const evalSuccess=document.getElementById('evalSuccess');
+  const evalError=document.getElementById('evalError');
+  const evalSubmit=document.getElementById('evalSubmit');
+  const evalStartedAt=document.getElementById('evalStartedAt');
+  const evalIntent=document.getElementById('evalIntent');
+  const evalDate=document.getElementById('evalDate');
+  const evalEndpoint='https://dysqdeqqikyjrmqmtpsl.supabase.co/functions/v1/parqgo-lead';
+  let lastFocus=null;
+
+  function openEval(intent='site'){
+    lastFocus=document.activeElement;
+    evalIntent.value=intent;
+    evalStartedAt.value=String(Date.now());
+    evalError.classList.remove('show');
+    evalError.textContent='';
+    evalModal.classList.add('open');
+    evalModal.setAttribute('aria-hidden','false');
+    document.body.classList.add('modal-open');
+    setTimeout(()=>document.getElementById('evalName')?.focus(),40);
+  }
+  function closeEval(){
+    evalModal.classList.remove('open');
+    evalModal.setAttribute('aria-hidden','true');
+    document.body.classList.remove('modal-open');
+    if(lastFocus && typeof lastFocus.focus==='function')lastFocus.focus();
+  }
+
+  document.querySelectorAll('.js-open-eval').forEach(el=>{
+    el.addEventListener('click',e=>{e.preventDefault();openEval(el.dataset.intent||'site')});
+  });
+  document.querySelectorAll('[data-close-eval]').forEach(el=>el.addEventListener('click',closeEval));
+  addEventListener('keydown',e=>{if(e.key==='Escape'&&evalModal.classList.contains('open'))closeEval()});
+
+  if(evalDate){
+    const today=new Date();
+    const local=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
+    evalDate.min=local;
+  }
+
+  evalForm.addEventListener('submit',async e=>{
+    e.preventDefault();
+    evalError.classList.remove('show');
+    const fd=new FormData(evalForm);
+    const payload={
+      name:String(fd.get('name')||'').trim(),
+      phone:String(fd.get('phone')||'').trim(),
+      email:String(fd.get('email')||'').trim(),
+      contact_preference:String(fd.get('contact_preference')||'').trim(),
+      preferred_date:String(fd.get('preferred_date')||'').trim(),
+      website:String(fd.get('website')||''),
+      started_at:Number(fd.get('started_at')||0),
+      intent:String(fd.get('intent')||'site')
+    };
+
+    if(payload.name.length<2){
+      evalError.textContent='Indica o teu nome.';
+      evalError.classList.add('show');
+      document.getElementById('evalName').focus();
+      return;
+    }
+    if(!/^[+0-9() .-]{7,30}$/.test(payload.phone)){
+      evalError.textContent='Indica um número de telemóvel válido.';
+      evalError.classList.add('show');
+      document.getElementById('evalPhone').focus();
+      return;
+    }
+
+    evalSubmit.disabled=true;
+    const oldText=evalSubmit.textContent;
+    evalSubmit.textContent='A enviar…';
+    try{
+      const res=await fetch(evalEndpoint,{
+        method:'POST',
+        headers:{'content-type':'application/json'},
+        body:JSON.stringify(payload)
+      });
+      const data=await res.json().catch(()=>({}));
+      if(!res.ok)throw new Error(data.error||'Não foi possível enviar o pedido.');
+      evalForm.classList.add('hide');
+      evalSuccess.classList.add('show');
+    }catch(err){
+      evalError.textContent=err?.message||'Não foi possível enviar o pedido. Tenta novamente.';
+      evalError.classList.add('show');
+    }finally{
+      evalSubmit.disabled=false;
+      evalSubmit.textContent=oldText;
+    }
+  });
+
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(reduce){document.querySelectorAll('.brand-video').forEach(v=>{try{v.pause();v.currentTime=0}catch(_){}})}
   const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
