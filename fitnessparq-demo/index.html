@@ -15,7 +15,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:78px}
 a{text-decoration:none;color:inherit} button,a{font:inherit}
 header{position:sticky;top:0;z-index:50;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,5vw,72px);background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(220,229,242,.85)}
 .brand{display:flex;align-items:center;gap:10px;color:var(--navy);min-width:0}
@@ -85,6 +85,8 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 .exp-card h4{font-size:24px;color:var(--navy);letter-spacing:-.035em;margin-bottom:10px}
 .exp-card p{color:var(--muted);line-height:1.58;font-size:15px}
 .exp-card strong{display:block;color:#263a62;margin-top:18px;font-size:13px}
+.exp-cta{position:relative;z-index:2;display:inline-flex;align-items:center;justify-content:center;min-height:42px;margin-top:18px;padding:0 14px;border-radius:11px;background:var(--blue);color:#fff;font-size:12px;font-weight:900;transition:transform .2s ease,background .2s ease}
+.exp-cta:hover{background:#1214aa;transform:translateY(-1px)}
 .exp-card:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-55px;bottom:-60px;background:rgba(22,217,186,.08)}
 
 
@@ -105,10 +107,22 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 .trust-card b{display:block;color:#fff;font-size:18px;line-height:1.25}
 .trust-card p{margin-top:8px;color:#b8c7e2;font-size:13px;line-height:1.5}
 .trust-note{margin-top:18px;padding:15px 17px;border-left:3px solid var(--cyan);background:rgba(22,217,186,.07);color:#cbdaf1;font-size:13px;line-height:1.55}
+.trust-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:22px;padding:0 18px;border-radius:12px;background:var(--cyan);color:var(--blue);font-size:13px;font-weight:950;transition:transform .2s ease}
+.trust-cta:hover{transform:translateY(-1px)}
 
 .after{padding:100px clamp(20px,6vw,90px);background:#fff}.after-head{max-width:820px;margin:0 auto 48px;text-align:center}.after-head .mini{color:#139e88;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
 .after h3{font-size:clamp(40px,5vw,68px);letter-spacing:-.055em;line-height:.95;color:var(--navy);margin:12px 0 16px}.after-head p{color:var(--muted);font-size:18px;line-height:1.6}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:auto}.card{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--soft)}.card b{display:block;color:var(--navy);font-size:21px;margin-bottom:7px}.card p{color:var(--muted);line-height:1.55}
+
+.sticky-cta{position:fixed;left:50%;bottom:12px;transform:translateX(-50%);z-index:80;width:min(760px,calc(100% - 32px));display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 10px 10px 18px;border-radius:17px;background:rgba(5,6,93,.96);color:#fff;border:1px solid rgba(255,255,255,.16);box-shadow:0 14px 40px rgba(5,6,93,.28);backdrop-filter:blur(14px)}
+.sticky-cta-copy{display:flex;flex-direction:column;min-width:0}
+.sticky-cta-copy small{font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:#9eb0e5;font-weight:850}
+.sticky-cta-copy b{font-size:14px;line-height:1.2}
+.sticky-cta a{flex:0 0 auto;min-height:44px;padding:0 18px;border-radius:11px;background:var(--cyan);color:var(--blue);display:inline-flex;align-items:center;justify-content:center;font-size:12px;font-weight:950}
+.whatsapp-float{position:fixed;right:18px;bottom:96px;z-index:79;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25D366;color:#fff;box-shadow:0 12px 30px rgba(0,0,0,.2);transition:transform .2s ease}
+.whatsapp-float:hover{transform:translateY(-2px) scale(1.02)}
+.whatsapp-float svg{width:28px;height:28px;display:block}
+
 .final{padding:88px clamp(20px,6vw,90px);display:grid;grid-template-columns:1fr auto;align-items:center;gap:32px;background:linear-gradient(135deg,var(--deep),var(--blue) 68%,#1214aa);color:#fff}.final h3{color:#fff;margin:0 0 14px;font-size:clamp(40px,5vw,68px);letter-spacing:-.055em;line-height:.95}.final h3 span{color:var(--cyan)}.final p{color:#c6d5f0;font-size:18px;max-width:650px}.final .cta{background:var(--cyan);color:var(--blue)}
 
 @media(max-width:900px){
@@ -122,6 +136,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   header{height:64px;padding:0 14px}.brand-media{width:40px;height:40px;flex-basis:40px;border-radius:11px}.brand-wordmark{font-size:20px}.nav-cta{min-height:40px;padding:0 12px;font-size:12px}
   .sim-stick{top:64px;height:calc(100svh - 64px)}.sim{height:580vh}.simulator{height:49%;top:30px}.sim-orbit{width:58%}.metric-panel{top:29%;right:8px;width:112px;gap:7px}.metric-chip{padding:7px 8px}.metric-chip small{font-size:7px}.metric-chip b{font-size:12px}
   .copy{bottom:18px;height:305px}.step h1,.step h2{font-size:42px}.step p{font-size:14.5px}.point:nth-child(3){display:none}.mode-pill{font-size:9px}
+  .sticky-cta{bottom:8px;width:calc(100% - 20px);padding:8px 8px 8px 12px;border-radius:15px}.sticky-cta-copy small{display:none}.sticky-cta-copy b{font-size:12px}.sticky-cta a{min-height:42px;padding:0 14px;font-size:11px}.whatsapp-float{right:12px;bottom:84px;width:52px;height:52px}
 }
 @media(prefers-reduced-motion:reduce){.step{transition:none}.scroll-hint i:after{animation:none}}
 </style>
@@ -256,24 +271,28 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <h4>Ao domicílio</h4>
       <p>Treino no conforto da tua casa, sem deslocações e com um plano pensado para o espaço e material que tens disponível.</p>
       <strong>Mais conveniência. Menos barreiras para treinar.</strong>
+      <a class="exp-cta" href="#contacto">Quero treinar em casa →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">↗</div>
       <h4>Ao ar livre</h4>
       <p>Parques, jardins e espaços exteriores podem ser o teu ginásio. Movimento, ar livre e variedade sem perder estrutura ou progressão.</p>
       <strong>Liberdade para treinar fora de quatro paredes.</strong>
+      <a class="exp-cta" href="#contacto">Quero treinar ao ar livre →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">1+1</div>
       <h4>Individual ou em dupla</h4>
       <p>Podes treinar sozinho ou com outra pessoa — parceiro, amigo, irmão, familiar ou colega. O importante é que o treino continue adaptado a quem está à frente do profissional.</p>
       <strong>Mais flexibilidade sem perder personalização.</strong>
+      <a class="exp-cta" href="#contacto">Quero treinar em dupla →</a>
     </article>
     <article class="exp-card">
       <div class="exp-icon">1:1</div>
       <h4>Acompanhamento próximo</h4>
       <p>Cada sessão é acompanhada, corrigida e adaptada ao que estás a sentir naquele dia. Mesmo em dupla, o acompanhamento continua próximo e ajustado a cada pessoa.</p>
       <strong>Mais atenção, mais segurança, melhor progressão.</strong>
+      <a class="exp-cta" href="#contacto">Quero começar →</a>
     </article>
   </div>
 </section>
@@ -285,6 +304,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       <h3>Mais de 8 anos de <span>experiência profissional.</span></h3>
       <p class="trust-intro">Experiência acumulada ao longo de mais de oito anos, com resultados comprovados e acompanhamento de pessoas com diferentes objetivos, idades e níveis de condição física.</p>
       <div class="trust-note">Experiência prática e formação caminham juntas: ensino superior, formação contínua e mais de oito anos de acompanhamento no terreno.</div>
+      <a class="trust-cta" href="#contacto">Começar com um PT qualificado →</a>
     </div>
     <div class="trust-badges">
       <article class="trust-card"><small>Base profissional</small><b>Formação de ensino superior</b><p>Conhecimento estruturado nas áreas do exercício, movimento e acompanhamento físico.</p></article>
@@ -311,6 +331,20 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   <a class="cta" href="mailto:fitnessparq@example.com?subject=Quero%20marcar%20uma%20avaliação">Marcar avaliação →</a>
 </section>
 
+<a class="whatsapp-float" id="whatsappCta" href="#contacto" aria-label="Contactar a ParQ Go por WhatsApp" title="WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16.04 3C9.39 3 4 8.29 4 14.82c0 2.26.65 4.46 1.88 6.35L4.65 28l7.02-1.82a12.17 12.17 0 0 0 4.36.8h.01c6.64 0 12.04-5.3 12.04-11.82C28.08 8.64 22.68 3 16.04 3Zm0 21.97h-.01a10.1 10.1 0 0 1-4.1-.85l-.29-.12-4.16 1.08.89-4.04-.19-.31a9.82 9.82 0 0 1-1.52-5.24C6.66 9.98 10.87 5.5 16.05 5.5c5.18 0 9.39 4.48 9.39 9.99 0 5.5-4.22 9.48-9.4 9.48Zm5.15-7.22c-.28-.14-1.65-.8-1.9-.9-.26-.09-.44-.14-.63.14-.18.28-.72.9-.88 1.08-.16.19-.32.21-.6.07-.28-.14-1.18-.43-2.25-1.37-.83-.72-1.39-1.62-1.55-1.9-.16-.28-.02-.43.12-.57.13-.12.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.63-1.49-.86-2.04-.23-.54-.46-.46-.63-.47h-.54c-.19 0-.49.07-.74.35-.26.28-.98.94-.98 2.28 0 1.34 1 2.64 1.14 2.82.14.19 1.96 2.94 4.75 4.13.66.28 1.18.45 1.58.57.67.21 1.27.18 1.75.11.53-.08 1.65-.66 1.88-1.3.23-.63.23-1.18.16-1.3-.07-.11-.26-.18-.53-.32Z"/>
+  </svg>
+</a>
+
+<div class="sticky-cta" role="region" aria-label="Marcar avaliação">
+  <div class="sticky-cta-copy">
+    <small>ParQ Go · Personal Training</small>
+    <b>Pronto para começar?</b>
+  </div>
+  <a href="#contacto">Marcar avaliação →</a>
+</div>
+
 <script>
 (()=>{
   const sec=document.querySelector('.sim');
@@ -324,6 +358,14 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   const metric1=document.getElementById('metric1'),metric2=document.getElementById('metric2');
   const metricLabel1=document.getElementById('metricLabel1'),metricLabel2=document.getElementById('metricLabel2');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const whatsappPhone='';
+  const whatsappCta=document.getElementById('whatsappCta');
+  if(whatsappCta && whatsappPhone){
+    const text=encodeURIComponent('Olá! Gostaria de saber mais sobre o acompanhamento da ParQ Go.');
+    whatsappCta.href='https://wa.me/'+whatsappPhone+'?text='+text;
+    whatsappCta.target='_blank';
+    whatsappCta.rel='noopener';
+  }
   if(reduce){document.querySelectorAll('.brand-video').forEach(v=>{try{v.pause();v.currentTime=0}catch(_){}})}
   const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
   const lerp=(a,b,t)=>a+(b-a)*t;
