@@ -229,7 +229,7 @@ body.modal-open{overflow:hidden}
     </span>
     <span class="brand-wordmark">ParQ <b>Go</b></span>
   </a>
-  <nav><a href="#sim">Benefícios</a><a href="#experiencia">Onde treinas</a><a href="#metodo">Como funciona</a><a href="#testemunhos">Testemunhos</a><a href="#contacto">Contacto</a></nav>
+  <nav><a href="#sim">Benefícios</a><a href="./sobre.html">Sobre mim</a><a href="#experiencia">Onde treinas</a><a href="#metodo">Como funciona</a><a href="#testemunhos">Testemunhos</a></nav>
   <a class="nav-cta js-open-eval" href="#avaliacao" data-intent="header">Marcar avaliação →</a>
 </header>
 
@@ -405,7 +405,10 @@ body.modal-open{overflow:hidden}
       <h3>Mais de 8 anos de <span>experiência profissional.</span></h3>
       <p class="trust-intro">Experiência acumulada ao longo de mais de oito anos, com resultados comprovados e acompanhamento de pessoas com diferentes objetivos, idades e níveis de condição física.</p>
       <div class="trust-note">Experiência prática e formação caminham juntas: ensino superior, formação contínua e mais de oito anos de acompanhamento no terreno.</div>
-      <a class="trust-cta js-open-eval" href="#avaliacao" data-intent="pt-qualificado">Começar com um PT qualificado →</a>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+        <a class="trust-cta js-open-eval" href="#avaliacao" data-intent="pt-qualificado">Começar com um PT qualificado →</a>
+        <a href="./sobre.html" style="display:inline-flex;align-items:center;min-height:46px;margin-top:22px;padding:0 16px;border:1px solid rgba(255,255,255,.2);border-radius:12px;color:#fff;font-size:12px;font-weight:900">Conhecer André e metodologia →</a>
+      </div>
     </div>
     <div class="trust-badges">
       <article class="trust-card"><small>Base profissional</small><b>Formação de ensino superior</b><p>Conhecimento estruturado nas áreas do exercício, movimento e acompanhamento físico.</p></article>
@@ -592,6 +595,9 @@ body.modal-open{overflow:hidden}
   document.querySelectorAll('.js-open-eval').forEach(el=>{
     el.addEventListener('click',e=>{e.preventDefault();openEval(el.dataset.intent||'site')});
   });
+  if(location.hash==='#avaliacao'){
+    setTimeout(()=>openEval('pagina-sobre'),120);
+  }
   document.querySelectorAll('[data-close-eval]').forEach(el=>el.addEventListener('click',closeEval));
   addEventListener('keydown',e=>{if(e.key==='Escape'&&evalModal.classList.contains('open'))closeEval()});
 
