@@ -219,6 +219,7 @@ body.modal-open{overflow:hidden}
 @media(prefers-reduced-motion:reduce){.step{transition:none}.scroll-hint i:after{animation:none}}
 .mobile-menu-toggle{display:none}.mobile-menu-toggle svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}@media(max-width:900px){header.parq-mobile-header{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:10px;padding-inline:14px;align-items:center}.parq-mobile-header>.brand{grid-column:1;min-width:0;gap:7px}.parq-mobile-header>.nav-cta{grid-column:2;grid-row:1;white-space:nowrap;min-height:40px;padding:0 12px;font-size:12px}.mobile-menu-toggle{display:grid;place-items:center;grid-column:3;grid-row:1;width:44px;height:44px;border:1px solid #dde1f3;border-radius:12px;background:#fff;color:#090a8d;cursor:pointer}.parq-mobile-header>nav{display:none;position:absolute;top:calc(100% + 1px);left:12px;right:12px;padding:12px;background:#fff;border:1px solid #dde1f3;border-radius:16px;box-shadow:0 16px 40px #090a8d20;max-height:70dvh;overflow-y:auto}.parq-mobile-header>nav.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0}.parq-mobile-header>nav a{display:block;padding:13px 12px;border-radius:9px;color:#090a8d;font-size:15px;font-weight:750}.parq-mobile-header>nav a:hover,.parq-mobile-header>nav a:focus-visible{background:#e8fbf6}.parq-mobile-header>nav a.active:after{display:none}.parq-mobile-header>nav a.active{background:#eef1ff}}@media(max-width:390px){header.parq-mobile-header{gap:7px;padding-inline:10px}.parq-mobile-header>.brand{gap:5px}.parq-mobile-header .brand-media{width:34px;height:34px;flex-basis:34px}.parq-mobile-header .brand-wordmark{font-size:17px}.parq-mobile-header>.nav-cta{font-size:10.5px;padding-inline:9px}}@media(max-width:335px){.parq-mobile-header .brand-wordmark{display:none}}
 .mobile-home-link{display:none}@media(max-width:900px){.parq-mobile-header>nav.is-open .mobile-home-link{display:block}}
+.parq-experience-layout{display:grid;grid-template-columns:minmax(0,.68fr) minmax(0,1.32fr);align-items:stretch;gap:24px;max-width:1180px;margin:0 auto}.parq-experience-layout .experience-grid{width:100%;margin:0;grid-template-columns:repeat(2,minmax(0,1fr))}.parq-outdoor-photo{position:relative;min-height:440px;margin:0;border-radius:24px;overflow:hidden;background:#e8fbf6}.parq-outdoor-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%;display:block}@media(max-width:900px){.parq-experience-layout{grid-template-columns:1fr}.parq-outdoor-photo{min-height:0;aspect-ratio:4/5;max-height:520px}.parq-experience-layout .experience-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.parq-experience-layout .experience-grid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="./assets/footer.css">
 </head>
@@ -348,7 +349,7 @@ body.modal-open{overflow:hidden}
     <h3>Treina onde te sentes melhor.</h3>
     <p>Não tens de adaptar a tua rotina ao treino. O treino adapta-se a ti — em casa, ao ar livre, individualmente ou em dupla, sempre com acompanhamento próximo.</p>
   </div>
-  <div class="experience-grid">
+  <div class="parq-experience-layout"><figure class="parq-outdoor-photo"><img src="./assets/e67961e1-39fb-46cb-a1c4-591effe8dcef.jpg" alt="Personal trainer da ParQ Go com equipamento de treino ao ar livre" width="717" height="1024" loading="lazy" decoding="async"></figure><div class="experience-grid">
     <article class="exp-card">
       <div class="exp-icon">⌂</div>
       <h4>Ao domicílio</h4>
@@ -378,6 +379,7 @@ body.modal-open{overflow:hidden}
       <a class="exp-cta js-open-eval" href="#avaliacao" data-intent="acompanhamento">Quero começar →</a>
     </article>
   </div>
+</div>
 </section>
 
 <section class="media-showcase" id="momentos">
