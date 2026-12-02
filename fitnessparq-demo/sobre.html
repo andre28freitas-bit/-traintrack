@@ -90,16 +90,17 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
   .whatsapp-float{right:12px;bottom:66px;width:48px;height:48px}.whatsapp-float svg{width:24px;height:24px}
 }
 @media(min-width:901px){.hero-grid{grid-template-columns:1.14fr .86fr}.hero-grid>.photo-wrap{grid-column:2;grid-row:1}.hero-grid>div:not(.photo-wrap){grid-column:1;grid-row:1}}
+.mobile-menu-toggle{display:none}.mobile-menu-toggle svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round}@media(max-width:900px){header.parq-mobile-header{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:10px;padding-inline:14px;align-items:center}.parq-mobile-header>.brand{grid-column:1;min-width:0;gap:7px}.parq-mobile-header>.nav-cta{grid-column:2;grid-row:1;white-space:nowrap;min-height:40px;padding:0 12px;font-size:12px}.mobile-menu-toggle{display:grid;place-items:center;grid-column:3;grid-row:1;width:44px;height:44px;border:1px solid #dde1f3;border-radius:12px;background:#fff;color:#090a8d;cursor:pointer}.parq-mobile-header>nav{display:none;position:absolute;top:calc(100% + 1px);left:12px;right:12px;padding:12px;background:#fff;border:1px solid #dde1f3;border-radius:16px;box-shadow:0 16px 40px #090a8d20;max-height:70dvh;overflow-y:auto}.parq-mobile-header>nav.is-open{display:flex;flex-direction:column;align-items:stretch;gap:0}.parq-mobile-header>nav a{display:block;padding:13px 12px;border-radius:9px;color:#090a8d;font-size:15px;font-weight:750}.parq-mobile-header>nav a:hover,.parq-mobile-header>nav a:focus-visible{background:#e8fbf6}.parq-mobile-header>nav a.active:after{display:none}.parq-mobile-header>nav a.active{background:#eef1ff}}@media(max-width:390px){header.parq-mobile-header{gap:7px;padding-inline:10px}.parq-mobile-header>.brand{gap:5px}.parq-mobile-header .brand-media{width:34px;height:34px;flex-basis:34px}.parq-mobile-header .brand-wordmark{font-size:17px}.parq-mobile-header>.nav-cta{font-size:10.5px;padding-inline:9px}}@media(max-width:335px){.parq-mobile-header .brand-wordmark{display:none}}
 </style>
 <link rel="stylesheet" href="./assets/footer.css">
 </head>
 <body>
-<header>
+<header class="parq-mobile-header">
   <a class="brand" href="./index.html" aria-label="ParQ Go">
     <span class="brand-media" aria-hidden="true"><video autoplay muted loop playsinline webkit-playsinline preload="auto"><source src="./assets/parqgo-logo-animated.mp4" type="video/mp4"></video></span>
     <span class="brand-wordmark">ParQ <b>Go</b></span>
   </a>
-  <nav>
+  <nav id="parq-navigation" aria-label="Navegação principal">
     <a href="./index.html">Início</a>
     <a class="active" href="./sobre.html">Sobre mim</a>
     <a href="#metodologia">Metodologia</a>
@@ -107,6 +108,7 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
     <a href="./index.html#testemunhos">Testemunhos</a>
   </nav>
   <a class="nav-cta" href="./index.html#avaliacao">Marcar avaliação →</a>
+<button type="button" class="mobile-menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="parq-navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
 </header>
 
 <main>
@@ -253,5 +255,6 @@ if(matchMedia('(prefers-reduced-motion: reduce)').matches){
   document.querySelectorAll('video').forEach(v=>{try{v.pause();v.currentTime=0}catch(_){}});
 }
 </script>
+<script>(()=>{const header=document.querySelector('.parq-mobile-header'),button=header?.querySelector('.mobile-menu-toggle'),nav=header?.querySelector('nav');if(!button||!nav)return;const setOpen=open=>{nav.classList.toggle('is-open',open);button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Fechar menu':'Abrir menu');button.querySelector('path').setAttribute('d',open?'M6 6l12 12M18 6L6 18':'M4 6h16M4 12h16M4 18h16')};button.addEventListener('click',()=>setOpen(button.getAttribute('aria-expanded')!=='true'));nav.addEventListener('click',e=>{if(e.target.closest('a'))setOpen(false)});document.addEventListener('click',e=>{if(!header.contains(e.target))setOpen(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&button.getAttribute('aria-expanded')==='true'){setOpen(false);button.focus()}});matchMedia('(max-width:900px)').addEventListener('change',()=>setOpen(false));})();</script>
 </body>
 </html>
