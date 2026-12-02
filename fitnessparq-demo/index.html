@@ -350,13 +350,35 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
       hipL=[305,420+y*.32];knL=[210,430];foL=[118,438];hipR=[300,430+y*.32];knR=[205,448];foR=[112,460];
       setCircle('mHead',head);document.getElementById('mHair').setAttribute('transform',`translate(${head[0]-390} ${head[1]-180}) rotate(12 390 180)`);
     }else if(mode==='run'){
-      const s=swing(t),c=Math.cos(t*Math.PI*2);
-      head=[390,152+Math.abs(s)*4];neckTop=[390,180];neckBottom=[390,196];shoulder=[390,215];hip=[390,355];
-      shL=[382,230];elL=[342+42*s,290+16*c];haL=[310+62*s,340+20*c];
-      shR=[398,230];elR=[438-42*s,290-16*c];haR=[470-62*s,340-20*c];
-      hipL=[380,370];knL=[335+64*s,470-22*c];foL=[300+95*s,595+18*c];
-      hipR=[400,370];knR=[445-64*s,470+22*c];foR=[480-95*s,595-18*c];
-      setCircle('mHead',head);document.getElementById('mHair').setAttribute('transform',`translate(0 ${head[1]-180})`);
+      /* Corrida no lugar: leitura frontal simples, sem cruzar membros */
+      const phase=Math.sin(t*Math.PI*2);
+      const leftLift=(phase+1)/2;
+      const rightLift=1-leftLift;
+      const bob=(1-Math.abs(phase))*5;
+
+      head=[390,154+bob];
+      neckTop=[390,182+bob];neckBottom=[390,198+bob];
+      shoulder=[390,217+bob];hip=[390,356+bob];
+
+      /* braços em oposição às pernas, sempre no seu lado do corpo */
+      shL=[378,232+bob];
+      elL=[344,282-28*rightLift+bob];
+      haL=[354,338-48*rightLift+bob];
+      shR=[402,232+bob];
+      elR=[436,282-28*leftLift+bob];
+      haR=[426,338-48*leftLift+bob];
+
+      /* joelhos alternam para cima; pés mantêm-se nos respetivos lados */
+      hipL=[378,371+bob];
+      knL=[360,478-72*leftLift+bob];
+      foL=[350,610-92*leftLift+bob];
+
+      hipR=[402,371+bob];
+      knR=[420,478-72*rightLift+bob];
+      foR=[430,610-92*rightLift+bob];
+
+      setCircle('mHead',head);
+      document.getElementById('mHair').setAttribute('transform',`translate(0 ${head[1]-180})`);
     }else{
       setCircle('mHead',head);document.getElementById('mHair').setAttribute('transform','');
     }
