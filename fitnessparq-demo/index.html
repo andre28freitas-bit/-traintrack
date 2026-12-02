@@ -110,6 +110,42 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 .trust-cta{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:22px;padding:0 18px;border-radius:12px;background:var(--cyan);color:var(--blue);font-size:13px;font-weight:950;transition:transform .2s ease}
 .trust-cta:hover{transform:translateY(-1px)}
 
+
+.media-showcase{padding:90px clamp(20px,6vw,90px);background:#fff}
+.media-head{max-width:820px;margin:0 auto 34px;text-align:center}
+.media-head .mini,.testimonials .mini{color:#139e88;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
+.media-head h3,.testimonials h3{font-size:clamp(38px,4.7vw,62px);letter-spacing:-.05em;line-height:.98;color:var(--navy);margin:10px 0 14px}
+.media-head p,.testimonials-head p{color:var(--muted);font-size:17px;line-height:1.6}
+.media-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:14px}
+.media-slot{position:relative;min-height:320px;border-radius:22px;overflow:hidden;background:linear-gradient(145deg,#eef1ff,#f8fbff);border:1px solid var(--line);display:flex;align-items:flex-end;padding:20px}
+.media-slot:nth-child(2),.media-slot:nth-child(3){min-height:260px}
+.media-slot:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 75% 22%,rgba(0,214,163,.22),transparent 30%),linear-gradient(135deg,rgba(9,10,141,.13),transparent 55%)}
+.media-slot-label{position:relative;z-index:2;display:flex;flex-direction:column;gap:4px}
+.media-slot-label b{color:var(--navy);font-size:18px}
+.media-slot-label span{color:var(--muted);font-size:12px}
+.media-placeholder{position:absolute;inset:0;display:grid;place-items:center;color:#7f88aa;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+
+.how-steps{position:relative;max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.how-step{position:relative;border:1px solid var(--line);border-radius:22px;padding:28px;background:var(--soft);min-height:245px}
+.how-step-num{width:42px;height:42px;border-radius:13px;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:950;margin-bottom:24px}
+.how-step h4{font-size:24px;color:var(--navy);letter-spacing:-.03em;margin-bottom:9px}
+.how-step p{color:var(--muted);font-size:15px;line-height:1.6}
+.how-step:not(:last-child):after{content:"→";position:absolute;right:-18px;top:50%;transform:translateY(-50%);z-index:3;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff;border:1px solid var(--line);color:var(--blue);font-weight:950}
+.how-cta-wrap{text-align:center;margin-top:30px}
+.how-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border-radius:12px;background:var(--blue);color:#fff;font-size:13px;font-weight:950}
+
+.testimonials{padding:100px clamp(20px,6vw,90px);background:linear-gradient(180deg,#f8f9ff,#fff)}
+.testimonials-head{max-width:800px;margin:0 auto 40px;text-align:center}
+.testimonial-grid{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.testimonial-card{border:1px solid var(--line);border-radius:22px;background:#fff;padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between}
+.testimonial-stars{color:#f3b61f;letter-spacing:.12em;font-size:14px}
+.testimonial-placeholder{color:#8a93ad;font-size:14px;line-height:1.6;font-style:italic;margin:18px 0}
+.testimonial-person{display:flex;align-items:center;gap:10px}
+.testimonial-avatar{width:38px;height:38px;border-radius:50%;background:#eef1ff;display:grid;place-items:center;color:var(--blue);font-weight:900}
+.testimonial-person div{display:flex;flex-direction:column}
+.testimonial-person b{font-size:13px;color:var(--navy)}
+.testimonial-person span{font-size:11px;color:var(--muted)}
+
 .after{padding:100px clamp(20px,6vw,90px);background:#fff}.after-head{max-width:820px;margin:0 auto 48px;text-align:center}.after-head .mini{color:#139e88;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:900}
 .after h3{font-size:clamp(40px,5vw,68px);letter-spacing:-.055em;line-height:.95;color:var(--navy);margin:12px 0 16px}.after-head p{color:var(--muted);font-size:18px;line-height:1.6}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1120px;margin:auto}.card{border:1px solid var(--line);border-radius:20px;padding:26px;background:var(--soft)}.card b{display:block;color:var(--navy);font-size:21px;margin-bottom:7px}.card p{color:var(--muted);line-height:1.55}
@@ -130,7 +166,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   .sim-stick:after{background:linear-gradient(180deg,rgba(5,18,49,.03) 24%,rgba(5,18,49,.16) 48%,rgba(5,18,49,.93) 70%,#051231 100%)}
   .simulator{top:25px;right:0;left:0;transform:none;width:100%;height:53%;padding:0 10px}.sim-orbit{width:52%}.metric-panel{right:12px;top:24%;width:128px}.metric-chip{padding:8px 9px}.metric-chip b{font-size:14px}
   .copy{left:22px;right:22px;top:auto;bottom:26px;transform:none;width:auto;height:320px}.step{top:auto;bottom:0}.step h1,.step h2{font-size:clamp(42px,12vw,58px);margin:12px 0 12px}.step p{font-size:15.5px}.points{margin-top:15px;gap:7px}.point{font-size:12.5px}.scroll-hint{margin-top:17px}
-  .rail{right:auto;left:22px;top:17px;transform:none;display:flex;gap:15px}.rail li{font-size:0;gap:0}.mode-pill{right:14px;top:12px}.experience-grid,.trust-badges,.cards,.proof-grid{grid-template-columns:1fr}.proof-item{border-right:0;border-bottom:1px solid var(--line);padding:16px}.proof-item:last-child{border-bottom:0}.trust-wrap{grid-template-columns:1fr;gap:34px}.final{grid-template-columns:1fr}
+  .rail{right:auto;left:22px;top:17px;transform:none;display:flex;gap:15px}.rail li{font-size:0;gap:0}.mode-pill{right:14px;top:12px}.experience-grid,.trust-badges,.cards,.proof-grid,.how-steps,.testimonial-grid,.media-grid{grid-template-columns:1fr}.proof-item{border-right:0;border-bottom:1px solid var(--line);padding:16px}.proof-item:last-child{border-bottom:0}.trust-wrap{grid-template-columns:1fr;gap:34px}.how-step:not(:last-child):after{content:"↓";right:auto;left:50%;top:auto;bottom:-27px;transform:translateX(-50%)}.media-slot,.media-slot:nth-child(2),.media-slot:nth-child(3){min-height:220px}.final{grid-template-columns:1fr}
 }
 @media(max-width:520px){
   header{height:64px;padding:0 14px}.brand-media{width:40px;height:40px;flex-basis:40px;border-radius:11px}.brand-wordmark{font-size:20px}.nav-cta{min-height:40px;padding:0 12px;font-size:12px}
@@ -151,7 +187,7 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
     </span>
     <span class="brand-wordmark">ParQ <b>Go</b></span>
   </a>
-  <nav><a href="#sim">Benefícios</a><a href="#experiencia">Onde treinas</a><a href="#profissional">Experiência</a><a href="#contacto">Contacto</a></nav>
+  <nav><a href="#sim">Benefícios</a><a href="#experiencia">Onde treinas</a><a href="#metodo">Como funciona</a><a href="#testemunhos">Testemunhos</a><a href="#contacto">Contacto</a></nav>
   <a class="nav-cta" href="#contacto">Marcar avaliação →</a>
 </header>
 
@@ -297,6 +333,28 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
   </div>
 </section>
 
+<section class="media-showcase" id="momentos">
+  <div class="media-head">
+    <div class="mini">Treino real · Pessoas reais</div>
+    <h3>É aqui que o treino acontece.</h3>
+    <p>Esta zona fica preparada para mostrar fotos e vídeos reais do acompanhamento — em casa, ao ar livre e em dupla.</p>
+  </div>
+  <div class="media-grid">
+    <article class="media-slot">
+      <div class="media-placeholder">Foto ou vídeo real</div>
+      <div class="media-slot-label"><b>Treino ao domicílio</b><span>Conforto, proximidade e adaptação ao espaço real.</span></div>
+    </article>
+    <article class="media-slot">
+      <div class="media-placeholder">Foto ou vídeo real</div>
+      <div class="media-slot-label"><b>Outdoor</b><span>Movimento, natureza e liberdade.</span></div>
+    </article>
+    <article class="media-slot">
+      <div class="media-placeholder">Foto ou vídeo real</div>
+      <div class="media-slot-label"><b>Individual ou em dupla</b><span>Acompanhamento próximo em qualquer formato.</span></div>
+    </article>
+  </div>
+</section>
+
 <section class="trust" id="profissional">
   <div class="trust-wrap">
     <div>
@@ -318,16 +376,55 @@ nav{display:flex;align-items:center;gap:28px;font-size:13px;font-weight:800;colo
 </section>
 
 <section class="after" id="metodo">
-  <div class="after-head"><div class="mini">Acompanhamento personalizado</div><h3>Treino com um objetivo maior.</h3><p>O ponto de partida não é “quanto queres perder?”. É perceber como te moves, como te sentes e que capacidades queres preservar ou melhorar — e construir um plano que funcione na tua vida real.</p></div>
-  <div class="cards">
-    <article class="card"><b>1. Avaliação</b><p>Histórico, rotina, força, mobilidade e capacidade atual para perceber o teu ponto de partida.</p></article>
-    <article class="card"><b>2. Plano</b><p>Treino personalizado e progressivo, adaptado à tua vida e à tua disponibilidade real.</p></article>
-    <article class="card"><b>3. Evolução</b><p>Acompanhamento contínuo para medir progresso e ajustar o treino quando necessário.</p></article>
+  <div class="after-head">
+    <div class="mini">Como funciona</div>
+    <h3>Treino com um objetivo maior.</h3>
+    <p>Começar é simples. Três momentos para perceber o teu ponto de partida e construir um acompanhamento realmente ajustado a ti.</p>
+  </div>
+  <div class="how-steps">
+    <article class="how-step">
+      <div class="how-step-num">01</div>
+      <h4>Deixa o teu contacto</h4>
+      <p>Entra em contacto e diz-nos o que procuras. Sem compromisso, sem formulários intermináveis e sem pressão.</p>
+    </article>
+    <article class="how-step">
+      <div class="how-step-num">02</div>
+      <h4>Faz a tua avaliação</h4>
+      <p>Percebemos histórico, rotina, mobilidade, força, capacidade atual e aquilo que queres melhorar.</p>
+    </article>
+    <article class="how-step">
+      <div class="how-step-num">03</div>
+      <h4>Define o teu plano</h4>
+      <p>Construímos um plano de treino individualizado, progressivo e adaptado à tua vida, disponibilidade e objetivos.</p>
+    </article>
+  </div>
+  <div class="how-cta-wrap"><a class="how-cta" href="#contacto">Quero começar →</a></div>
+</section>
+
+<section class="testimonials" id="testemunhos">
+  <div class="testimonials-head">
+    <div class="mini">Resultados reais</div>
+    <h3>Quem treina connosco conta melhor a história.</h3>
+    <p>Esta secção fica preparada para receber os melhores testemunhos reais da ParQ Go.</p>
+  </div>
+  <div class="testimonial-grid">
+    <article class="testimonial-card">
+      <div><div class="testimonial-stars">★★★★★</div><p class="testimonial-placeholder">Adicionar aqui um testemunho real de um cliente.</p></div>
+      <div class="testimonial-person"><div class="testimonial-avatar">01</div><div><b>Testemunho real</b><span>Cliente ParQ Go</span></div></div>
+    </article>
+    <article class="testimonial-card">
+      <div><div class="testimonial-stars">★★★★★</div><p class="testimonial-placeholder">Adicionar aqui um testemunho real de um cliente.</p></div>
+      <div class="testimonial-person"><div class="testimonial-avatar">02</div><div><b>Testemunho real</b><span>Cliente ParQ Go</span></div></div>
+    </article>
+    <article class="testimonial-card">
+      <div><div class="testimonial-stars">★★★★★</div><p class="testimonial-placeholder">Adicionar aqui um testemunho real de um cliente.</p></div>
+      <div class="testimonial-person"><div class="testimonial-avatar">03</div><div><b>Testemunho real</b><span>Cliente ParQ Go</span></div></div>
+    </article>
   </div>
 </section>
 
 <section class="final" id="contacto">
-  <div><h3>Começa por uma <span>avaliação.</span></h3><p>Percebe onde estás hoje e constrói um plano focado em força, saúde, autonomia e qualidade de vida.</p></div>
+  <div><h3>Começa por uma <span>avaliação.</span></h3><p>Deixa o teu contacto, percebe onde estás hoje e constrói um plano focado em força, saúde, autonomia e qualidade de vida.</p></div>
   <a class="cta" href="mailto:fitnessparq@example.com?subject=Quero%20marcar%20uma%20avaliação">Marcar avaliação →</a>
 </section>
 
