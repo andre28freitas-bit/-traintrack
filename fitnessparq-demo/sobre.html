@@ -123,7 +123,7 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 .beliefs{padding:88px clamp(20px,6vw,90px);background:#fff}.section-head{max-width:820px;margin:0 auto 38px;text-align:center}.section-head h2{font-size:clamp(38px,5vw,64px);letter-spacing:-.055em;line-height:.98;color:var(--blue);margin:10px 0 14px}.section-head p{font-size:17px;line-height:1.6;color:var(--muted)}
 .belief-grid{max-width:1120px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.belief{border:1px solid var(--line);border-radius:20px;padding:23px;background:var(--soft)}.belief-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:#e8fbf6;color:#089c84;font-size:20px;margin-bottom:17px}.belief h3{font-size:19px;color:var(--blue);margin-bottom:7px}.belief p{font-size:14px;line-height:1.55;color:var(--muted)}
 
-.philosophy{padding:84px clamp(20px,6vw,90px);background:var(--blue);color:#fff}.philosophy-wrap{max-width:1120px;margin:auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}.philosophy h2{font-size:clamp(40px,5vw,66px);line-height:.96;letter-spacing:-.055em;margin:10px 0 18px}.philosophy h2 span{color:var(--cyan)}.philosophy p{font-size:17px;line-height:1.65;color:#cad5f3}.quote-box{padding:30px;border:1px solid rgba(255,255,255,.14);border-radius:24px;background:rgba(255,255,255,.055)}.quote-box blockquote{font-size:clamp(24px,3vw,36px);line-height:1.2;letter-spacing:-.035em;font-weight:800}.quote-box small{display:block;margin-top:18px;color:#9daee3;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:850}
+.philosophy{padding:84px clamp(20px,6vw,90px);background:var(--blue);color:#fff}.philosophy-wrap{max-width:1120px;margin:auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}.philosophy h2{font-size:clamp(40px,5vw,66px);line-height:.96;letter-spacing:-.055em;margin:10px 0 18px}.philosophy h2 span{color:var(--cyan)}.philosophy p{font-size:17px;line-height:1.65;color:#cad5f3}.quote-box{padding:30px;border:1px solid rgba(255,255,255,.14);border-radius:24px;background:rgba(255,255,255,.055)}.quote-box .philosophy-highlight{font-size:clamp(24px,3vw,36px);line-height:1.2;letter-spacing:-.035em;font-weight:800}.quote-box small{display:block;margin-top:18px;color:#9daee3;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:850}
 
 .practice{padding:88px clamp(20px,6vw,90px);background:#f7f8ff}
 .practice-wrap{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:center}
@@ -206,16 +206,16 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
     <div>
       <h1 class="about-title" id="sobre-titulo"><span class="kicker trainer-name">André Guimarães · Personal Trainer</span> Treino com ciência.<br>
 <span>Saúde para a vida.</span></h1>
-      <p class="hero-copy"><strong>Acredito que treinar é preparar o corpo para o futuro.</strong> O meu foco é desenvolver a tua força e capacidade física, ao ar livre ou ao domicílio, para viveres com mais mobilidade, autonomia e qualidade de vida.</p>
-      <p class="hero-copy" style="margin-top:14px">A saúde é a soma de vários fatores: treino, alimentação, sono, descanso, diferentes formas de movimento e experiências que nos mantêm ativos, capazes e felizes. O treino deve encaixar na vida — não o contrário.</p>
+      <p class="hero-copy">Sou o André Guimarães, Personal Trainer. Trabalho a força, a mobilidade e a capacidade física através de treino personalizado ao ar livre e ao domicílio.</p>
+      <p class="hero-copy" style="margin-top:14px">O treino deve enquadrar-se na tua rotina, em conjunto com a alimentação, o sono e o descanso.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="./#avaliacao">Marcar avaliação →</a>
         <a class="btn-secondary" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20ajudar-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
       <div class="quick-facts">
         <div class="fact"><small>Experiência</small><b>+8 anos no projeto</b></div>
-        <div class="fact"><small>Formação</small><b>Ensino superior</b></div>
-        <div class="fact"><small>Abordagem</small><b>Ciência + vida real</b></div>
+        <div class="fact"><small>Formação</small><b>Educação Física e Desporto</b></div>
+        <div class="fact"><small>Especialidade</small><b>Personal Training</b></div>
       </div>
     </div>
   </div>
@@ -223,30 +223,27 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 
 <section class="beliefs" aria-labelledby="filosofia-titulo">
   <div class="section-head">
-    <div class="kicker">No que acredito</div>
-    <h2 id="filosofia-titulo">Saúde acima de tudo.</h2>
-    <p>O objetivo não é apenas melhorar números ou performance no treino. É construir um corpo capaz de acompanhar a vida que queres viver.</p>
+    <h2 id="filosofia-titulo">O meu foco no treino</h2>
+    <p>O objetivo é melhorar a capacidade física para as atividades do dia a dia.</p>
   </div>
   <div class="belief-grid">
-    <article class="belief"><div class="belief-icon" aria-hidden="true">♡</div><h3>Saúde como prioridade</h3><p>O treino é uma ferramenta para melhorar bem-estar, capacidade física e qualidade de vida — não um fim em si mesmo.</p></article>
-    <article class="belief"><div class="belief-icon" aria-hidden="true">↗</div><h3>Mobilidade e autonomia</h3><p>Força e movimento devem ajudar-te a continuar independente, confiante e livre ao longo dos anos.</p></article>
-    <article class="belief"><div class="belief-icon" aria-hidden="true">∞</div><h3>Preparar o futuro</h3><p>Treinar hoje é criar reserva física para amanhã: mais capacidade, mais opções e menos limitações.</p></article>
-    <article class="belief"><div class="belief-icon" aria-hidden="true">＋</div><h3>Saúde é uma soma</h3><p>Treino, alimentação, sono, descanso e consistência trabalham em conjunto. Nenhum fator vive isolado.</p></article>
-    <article class="belief"><div class="belief-icon" aria-hidden="true">☀</div><h3>Liberdade para viver</h3><p>Não é preciso viver no ginásio para ter resultados. É preciso treinar bem e continuar a viver, explorar e ser feliz.</p></article>
-    <article class="belief"><div class="belief-icon" aria-hidden="true">⌁</div><h3>Ciência aplicada</h3><p>A metodologia deve ser atualizada, individualizada e baseada em princípios sólidos de treino e progressão.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">♡</div><h3>Saúde como prioridade</h3><p>O exercício faz parte dos hábitos que ajudam a preservar a saúde.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">↗</div><h3>Mobilidade e autonomia</h3><p>Trabalho a força, o equilíbrio e a mobilidade para manter a independência.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">∞</div><h3>Preparar o futuro</h3><p>O treino regular ajuda a manter a capacidade física com a idade.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">＋</div><h3>Sono, alimentação e descanso</h3><p>A recuperação também faz parte do progresso no treino.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">☀</div><h3>Treinar fora do ginásio</h3><p>Adapto os exercícios ao espaço e ao tempo disponíveis.</p></article>
+    <article class="belief"><div class="belief-icon" aria-hidden="true">⌁</div><h3>Ciência aplicada</h3><p>Ajusto a carga e o esforço com base na avaliação e na evolução de cada pessoa.</p></article>
   </div>
 </section>
 
 <section class="philosophy" aria-labelledby="vida-titulo">
   <div class="philosophy-wrap">
     <div>
-      <div class="kicker" style="color:#80efdc">Uma visão de longo prazo</div>
-      <h2 id="vida-titulo">Treinar menos por obrigação.<br><span>Viver mais por escolha.</span></h2>
-      <p>O treino não deve roubar-te a vida. Deve dar-te mais vida: energia para trabalhar, brincar, viajar, praticar outros desportos e continuar a fazer aquilo de que gostas.</p>
+      <h2 id="vida-titulo">Força para as<br><span>atividades do dia a dia.</span></h2>
+      <p>Quero ajudar-te a manter a capacidade de trabalhar, brincar com os teus filhos, viajar e praticar outros desportos.</p>
     </div>
     <div class="quote-box">
-      <blockquote>“O melhor programa de treino é aquele que te prepara para viver melhor — hoje e no futuro.”</blockquote>
-      <small>Filosofia ParQ Home &amp; PT</small>
+      <p class="philosophy-highlight">Treina para manter a tua autonomia à medida que envelheces.</p>
     </div>
   </div>
 </section>
@@ -258,12 +255,12 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
     </div>
     <div class="practice-copy">
       <div class="kicker">Metodologia na prática</div>
-      <h2>Cada treino começa antes do primeiro exercício.</h2>
-      <p>Acompanhamento personalizado também significa observar, avaliar, registar e ajustar. O treino não é uma sequência aleatória de exercícios: existe uma lógica de progressão construída para cada pessoa.</p>
+      <h2>Avaliação e progressão do treino</h2>
+      <p>Avalio a tua condição física, registo a evolução e ajusto o plano de treino.</p>
       <div class="practice-points">
-        <div class="practice-point"><i>✓</i><span>Avaliação e prescrição ajustadas ao ponto de partida.</span></div>
-        <div class="practice-point"><i>✓</i><span>Progressão de carga, esforço e complexidade acompanhada ao longo do tempo.</span></div>
-        <div class="practice-point"><i>✓</i><span>Decisões baseadas em ciência, experiência e resposta individual.</span></div>
+        <div class="practice-point"><i>✓</i><span>Avaliação da condição física e prescrição de exercício.</span></div>
+        <div class="practice-point"><i>✓</i><span>Progressão da carga, esforço e dificuldade dos exercícios.</span></div>
+        <div class="practice-point"><i>✓</i><span>Ajustes em função da resposta ao treino.</span></div>
       </div>
     </div>
   </div>
@@ -271,34 +268,30 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 
 <section class="method" id="metodologia" aria-labelledby="metodologia-titulo">
   <div class="section-head">
-    <div class="kicker">Metodologia</div>
-    <h2 id="metodologia-titulo">Um método completo e individualizado.</h2>
-    <p>A metodologia é aplicada e especializada de acordo com cada aluno, combinando diferentes estímulos para desenvolver força, controlo, resistência, capacidade cardiorrespiratória e movimento.</p>
+    <h2 id="metodologia-titulo">Metodologia de treino</h2>
+    <p>Combino diferentes métodos de treino em função da avaliação e dos objetivos de cada pessoa.</p>
   </div>
   <div class="method-grid">
-    <article class="method-card"><div class="method-num" aria-hidden="true">01</div><h3>Treino calisténico</h3><p>Desenvolvimento de força e controlo corporal através do peso do corpo, com progressões ajustadas à capacidade individual.</p></article>
-    <article class="method-card"><div class="method-num" aria-hidden="true">02</div><h3>Treino de força</h3><p>Melhoria da perceção de esforço (RPE) e controlo da progressão de carga para evoluir com estrutura e segurança.</p></article>
-    <article class="method-card"><div class="method-num" aria-hidden="true">03</div><h3>Aptidão cardiorrespiratória</h3><p>Trabalho orientado para capacidade cardiorrespiratória, VO₂max, agilidade, velocidade e reação.</p></article>
-    <article class="method-card"><div class="method-num" aria-hidden="true">04</div><h3>Treino integrado</h3><p>Combinação estratégica de diferentes capacidades físicas para criar um corpo mais completo e funcional.</p></article>
-    <article class="method-card"><div class="method-num" aria-hidden="true">05</div><h3>Treino triplanar</h3><p>Movimento nos diferentes planos para melhorar controlo, capacidade funcional e preparação para situações da vida real.</p></article>
-    <article class="method-card"><div class="method-num" aria-hidden="true">06</div><h3>Potência muscular</h3><p>Desenvolvimento da capacidade de produzir força de forma rápida e eficiente, respeitando o nível de cada pessoa.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">01</div><h3>Treino calisténico</h3><p>Exercícios com o peso do corpo para desenvolver força e controlo corporal.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">02</div><h3>Treino de força</h3><p>Progressão de carga com base na perceção de esforço (RPE) e na execução dos exercícios.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">03</div><h3>Aptidão cardiorrespiratória</h3><p>Treino da resistência cardiorrespiratória, VO₂max, agilidade, velocidade e reação.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">04</div><h3>Treino integrado</h3><p>Combinação de força, resistência e mobilidade na mesma sessão.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">05</div><h3>Treino triplanar</h3><p>Exercícios nos três planos de movimento para melhorar o controlo corporal.</p></article>
+    <article class="method-card"><div class="method-num" aria-hidden="true">06</div><h3>Potência muscular</h3><p>Exercícios para produzir força rapidamente, ajustados ao nível de treino.</p></article>
   </div>
 </section>
 
 <section class="credentials" aria-labelledby="formacao-titulo">
   <div class="cred-wrap">
     <div class="cred-left">
-      <div class="kicker">Experiência e formação</div>
-      <h2 id="formacao-titulo">Conhecimento que se aplica no terreno.</h2>
-      <p>Experiência prática, formação académica e atualização contínua para transformar conhecimento em acompanhamento mais preciso e individualizado.</p>
-      <div class="cred-stat"><span class="cred-pill">+3 anos em ginásio</span><span class="cred-pill">+8 anos com o projeto</span><span class="cred-pill">Formação contínua</span></div>
+      <h2 id="formacao-titulo">Experiência e formação</h2>
     </div>
     <div class="timeline">
       <div class="cred-item"><small>Experiência</small><b>+3 anos de experiência em ginásio</b><span>Especialidade em Personal Training e aulas de grupo.</span></div>
-      <div class="cred-item"><small>Projeto</small><b>+8 anos com o projeto ParQ</b><span>Acompanhamento personalizado em contexto outdoor e ao domicílio.</span></div>
+      <div class="cred-item"><small>Projeto</small><b>+8 anos com o projeto ParQ</b><span>Treino personalizado ao ar livre e ao domicílio.</span></div>
       <div class="cred-item"><small>Ensino superior</small><b>Licenciatura em Educação Física e Desporto</b></div>
       <div class="cred-item"><small>Pós-graduação</small><b>Técnicas Avançadas de Personal Training</b><span>Fitness Academy.</span></div>
-      <div class="cred-item"><small>Certificação</small><b>Coaching para Personal Training — certificação intensiva avançada</b><span>Fitness Academy.</span></div>
+      <div class="cred-item"><small>Certificação</small><b>Coaching para Personal Training (certificação intensiva avançada)</b><span>Fitness Academy.</span></div>
       <div class="cred-item"><small>Formação</small><b>Group Trainer de TRX</b></div>
       <div class="cred-item"><small>Programa avançado · 74h</small><b>Avaliação e Prescrição de Exercício</b><span>CFC Solinca.</span></div>
     </div>
@@ -307,7 +300,7 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 
 <section class="cta-band" aria-labelledby="avaliacao-titulo">
   <div class="cta-band-wrap">
-    <div><h2 id="avaliacao-titulo">Queres treinar com um propósito <span>maior?</span></h2><p>Começa por uma avaliação. Percebemos onde estás hoje e construímos um plano ajustado à tua vida e ao teu futuro.</p></div>
+    <div><h2 id="avaliacao-titulo">Marca a tua <span>avaliação.</span></h2><p>Avaliamos a tua condição física e definimos o plano de treino.</p></div>
     <a class="btn-primary" href="./#avaliacao">Marcar avaliação →</a>
   </div>
 </section>
