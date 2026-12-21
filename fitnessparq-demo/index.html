@@ -335,6 +335,15 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
 @media(max-width:520px){.eval-form{grid-template-columns:minmax(0,1fr);gap:12px}.eval-field input,.eval-field select{font-size:16px}.eval-panel{max-height:88dvh;overscroll-behavior:contain}.eval-note{font-size:11px}}
 /* Perguntas frequentes */
 .faq{padding:80px clamp(20px,6vw,90px) 96px;background:#f7f8ff}.faq-wrap{max-width:950px;margin:0 auto}.faq h2{color:var(--navy);font-size:clamp(30px,4.2vw,52px);line-height:1.12;letter-spacing:-.045em;max-width:850px;margin:0 auto 34px;text-align:center}.faq-list{display:grid;gap:12px}.faq-item{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}.faq-item summary{display:flex;gap:16px;align-items:center;justify-content:space-between;list-style:none;padding:17px 20px;min-height:60px;cursor:pointer;color:var(--navy)}.faq-item summary::-webkit-details-marker{display:none}.faq-item summary::marker{content:""}.faq-item h3{margin:0;font-size:clamp(15px,1.65vw,18px);font-weight:650;line-height:1.4;letter-spacing:normal;min-width:0;overflow-wrap:break-word}.faq-item summary:focus-visible{outline:2px solid #087d68;outline-offset:-3px;border-radius:12px}.faq-item[open] summary{color:#087d68}.faq-icon{position:relative;display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:50%;background:#eef1ff;color:var(--navy)}.faq-icon::before,.faq-icon::after{content:"";position:absolute;width:12px;height:2px;background:currentColor;border-radius:1px}.faq-icon::after{transform:rotate(90deg)}.faq-item[open] .faq-icon{background:#e8fbf6;color:#087d68}.faq-item[open] .faq-icon::after{transform:rotate(0)}.faq-item p{margin:0;padding:0 20px 20px;color:#53617f;font-size:15px;line-height:1.7;max-width:850px;overflow-wrap:break-word}@media(max-width:520px){.faq{padding:58px 18px 72px}.faq h2{text-align:left;margin-bottom:24px}.faq-item summary{padding:14px;gap:10px;min-height:56px}.faq-item p{padding:0 14px 16px;font-size:14px}.faq-icon{width:26px;height:26px;flex-basis:26px}}
+
+/* Primary actions: stronger contrast on light and dark surfaces */
+.nav-cta,.exp-cta,.how-cta,.eval-submit{background:#090a8d;color:#fff;border:1px solid #090a8d}
+.nav-cta:hover,.exp-cta:hover,.how-cta:hover,.eval-submit:not([disabled]):hover{background:#05065d;border-color:#05065d;color:#fff}
+.trust-cta,.final .cta,.sticky-book{background:#56efc4;color:#05065d;border:1px solid #56efc4}
+.trust-cta:hover,.final .cta:hover,.sticky-book:hover{background:#8af6d9;border-color:#8af6d9;color:#05065d}
+.trust-cta:focus-visible,.final .cta:focus-visible,.sticky-book:focus-visible,.sticky-call:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sticky-call{border-color:rgba(255,255,255,.55);color:#fff}
+.sticky-call:hover{background:rgba(255,255,255,.2)}
 </style>
 <link rel="stylesheet" href="./assets/footer.css">
 <noscript><style>@media(max-width:1250px){header.parq-mobile-header{height:auto;position:relative;display:flex;flex-wrap:wrap;padding:12px 14px}header.parq-mobile-header .mobile-menu-toggle{display:none}header.parq-mobile-header>nav{display:flex;flex-wrap:wrap;width:100%;position:static;max-height:none;box-shadow:none;padding:0;gap:6px;border:0}header.parq-mobile-header>nav .mobile-home-link{display:block}}</style></noscript>
@@ -519,17 +528,17 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
     <article class="how-step">
       <div class="how-step-num" aria-hidden="true">01</div>
       <h3>Pedido de avaliação</h3>
-      <p>Deixe os seus contactos para agendarmos a avaliação.</p>
+      <p>Deixe os seus contactos para agendar a avaliação.</p>
     </article>
     <article class="how-step">
       <div class="how-step-num" aria-hidden="true">02</div>
       <h3>Avaliação inicial</h3>
-      <p>Avaliamos o seu historial, a força, a mobilidade e os seus objetivos.</p>
+      <p>São avaliados o seu historial, a força, a mobilidade e os seus objetivos.</p>
     </article>
     <article class="how-step">
       <div class="how-step-num" aria-hidden="true">03</div>
       <h3>Plano de treino</h3>
-      <p>Definimos os exercícios, a frequência e a progressão de acordo com as suas necessidades.</p>
+      <p>Os exercícios, a frequência e a progressão são definidos de acordo com as suas necessidades.</p>
     </article>
   </div>
   <div class="how-cta-wrap"><a class="how-cta js-open-eval" href="#avaliacao" data-intent="como-funciona">Marcar avaliação →</a></div>
@@ -561,7 +570,7 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
     <div class="faq-list">
       <details class="faq-item">
         <summary><h3>Em que localidades estão disponíveis os serviços de Personal Training?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
-        <p>Os serviços estão disponíveis em Matosinhos, Leça da Palmeira, Maia e algumas zonas do Porto, num raio aproximado de 15 km em torno de Matosinhos. Para outras localidades, entre em contacto para avaliarmos a disponibilidade.</p>
+        <p>Os serviços estão disponíveis em Matosinhos, Leça da Palmeira, Maia e algumas zonas do Porto, num raio aproximado de 15 km em torno de Matosinhos. Para outras localidades, entre em contacto para confirmar a disponibilidade.</p>
       </details>
       <details class="faq-item">
         <summary><h3>Onde posso treinar ao ar livre com um Personal Trainer?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
@@ -609,15 +618,15 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
       </details>
       <details class="faq-item">
         <summary><h3>Quanto custa o acompanhamento com um Personal Trainer?</h3><span class="faq-icon" aria-hidden="true"></span></summary>
-        <p>O valor do acompanhamento depende das suas necessidades, objetivos e do plano de treino definido para si. Para conhecer as condições e receber uma proposta personalizada, <a href="https://wa.me/351911720761" target="_blank" rel="noopener noreferrer" style="color:var(--blue);text-decoration:underline;text-underline-offset:3px">entre em contacto connosco</a>.</p>
+        <p>O valor do acompanhamento depende das suas necessidades, objetivos e do plano de treino definido para si. Para conhecer as condições e receber uma proposta personalizada, <a href="https://wa.me/351911720761" target="_blank" rel="noopener noreferrer" style="color:var(--blue);text-decoration:underline;text-underline-offset:3px">entre em contacto</a>.</p>
       </details>
     </div>
   </div>
 </section>
 
 <section class="final" id="contacto" aria-labelledby="contacto-titulo">
-  <div><h2 id="contacto-titulo">Comece por uma <span>avaliação.</span></h2><p>Marque uma avaliação para definirmos o plano de treino mais adequado para si.</p></div>
-  <a class="cta js-open-eval" href="#avaliacao" data-intent="final">Marcar avaliação →</a><noscript><p>Para marcar a avaliação, <a href="tel:+351911720761">ligue +351 911 720 761</a> ou <a href="https://wa.me/351911720761">contacte-nos por WhatsApp</a>.</p></noscript>
+  <div><h2 id="contacto-titulo">Comece por uma <span>avaliação.</span></h2><p>Marque uma avaliação para definir o plano de treino mais adequado para si.</p></div>
+  <a class="cta js-open-eval" href="#avaliacao" data-intent="final">Marcar avaliação →</a><noscript><p>Para marcar a avaliação, <a href="tel:+351911720761">ligue +351 911 720 761</a> ou <a href="https://wa.me/351911720761">entre em contacto por WhatsApp</a>.</p></noscript>
 </section>
 
 </main>
@@ -628,7 +637,7 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
     <button class="eval-close" type="button" aria-label="Fechar" data-close-eval>×</button>
     <div class="eval-kicker">ParQ Home &amp; PT · Avaliação inicial</div>
     <h2 id="evalTitle">Marcar avaliação</h2>
-    <p class="eval-intro">Deixe os seus contactos para agendarmos a avaliação.</p>
+    <p class="eval-intro">Deixe os seus contactos para agendar a avaliação.</p>
 
     <form class="eval-form" id="evalForm" novalidate aria-describedby="evalNote">
       <input class="eval-honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -670,16 +679,16 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
     <div class="eval-success" id="evalSuccess">
       <div class="success-icon">✓</div>
       <h3 tabindex="-1" id="evalSuccessTitle">Pedido recebido.</h3>
-      <p>Entraremos em contacto consigo para agendar a avaliação.</p>
+      <p>Receberá um contacto para agendar a avaliação.</p>
       <div class="eval-success-actions">
-        <a class="wa" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20esclarecer-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="wa" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Pode%20esclarecer-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
         <a class="call" href="tel:+351911720761">Ligar agora</a>
       </div>
     </div>
   </div>
 </div>
 
-<a class="whatsapp-float" id="whatsappCta" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20esclarecer-me%3F" target="_blank" rel="noopener" aria-label="Contactar a ParQ Home &amp; PT por WhatsApp" title="WhatsApp">
+<a class="whatsapp-float" id="whatsappCta" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Pode%20esclarecer-me%3F" target="_blank" rel="noopener" aria-label="Contactar a ParQ Home &amp; PT por WhatsApp" title="WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true">
     <path fill="currentColor" d="M16.04 3C9.39 3 4 8.29 4 14.82c0 2.26.65 4.46 1.88 6.35L4.65 28l7.02-1.82a12.17 12.17 0 0 0 4.36.8h.01c6.64 0 12.04-5.3 12.04-11.82C28.08 8.64 22.68 3 16.04 3Zm0 21.97h-.01a10.1 10.1 0 0 1-4.1-.85l-.29-.12-4.16 1.08.89-4.04-.19-.31a9.82 9.82 0 0 1-1.52-5.24C6.66 9.98 10.87 5.5 16.05 5.5c5.18 0 9.39 4.48 9.39 9.99 0 5.5-4.22 9.48-9.4 9.48Zm5.15-7.22c-.28-.14-1.65-.8-1.9-.9-.26-.09-.44-.14-.63.14-.18.28-.72.9-.88 1.08-.16.19-.32.21-.6.07-.28-.14-1.18-.43-2.25-1.37-.83-.72-1.39-1.62-1.55-1.9-.16-.28-.02-.43.12-.57.13-.12.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.63-1.49-.86-2.04-.23-.54-.46-.46-.63-.47h-.54c-.19 0-.49.07-.74.35-.26.28-.98.94-.98 2.28 0 1.34 1 2.64 1.14 2.82.14.19 1.96 2.94 4.75 4.13.66.28 1.18.45 1.58.57.67.21 1.27.18 1.75.11.53-.08 1.65-.66 1.88-1.3.23-.63.23-1.18.16-1.3-.07-.11-.26-.18-.53-.32Z"/>
   </svg>
