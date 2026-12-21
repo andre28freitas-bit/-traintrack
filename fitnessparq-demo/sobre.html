@@ -180,6 +180,15 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 .skip-link{position:fixed;top:8px;left:8px;z-index:200;transform:translateY(-160%);background:#fff;color:#090a8d;padding:12px 16px;border:2px solid #090a8d;border-radius:8px;font-weight:800}.skip-link:focus{transform:none}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #087d68;outline-offset:3px}main:focus{outline:none}.parq-footer address{font-style:normal}.parq-footer .footer-nav{display:block}.parq-footer a:focus-visible{outline-color:#00d6a3}section[id]{scroll-margin-top:82px}@media(max-width:520px){section[id]{scroll-margin-top:72px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
 .hero h1.about-title .trainer-name{display:block;font-size:12px;line-height:1.4;letter-spacing:.13em;text-transform:uppercase;margin-bottom:12px;color:#087d68;font-weight:850}
+ 
+/* Primary actions: stronger contrast on light and dark surfaces */
+.nav-cta,.btn-primary{background:#090a8d;color:#fff;border:1px solid #090a8d}
+.nav-cta:hover,.btn-primary:hover{background:#05065d;border-color:#05065d;color:#fff}
+.cta-band .btn-primary,.sticky-book{background:#56efc4;color:#05065d;border:1px solid #56efc4}
+.cta-band .btn-primary:hover,.sticky-book:hover{background:#8af6d9;border-color:#8af6d9;color:#05065d}
+.cta-band .btn-primary:focus-visible,.sticky-book:focus-visible,.sticky-call:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.sticky-call{border-color:rgba(255,255,255,.55);color:#fff}
+.sticky-call:hover{background:rgba(255,255,255,.2)}
 </style>
 <link rel="stylesheet" href="./assets/footer.css">
 <noscript><style>@media(max-width:1250px){header.parq-mobile-header{height:auto;position:relative;display:flex;flex-wrap:wrap;padding:12px 14px}header.parq-mobile-header .mobile-menu-toggle{display:none}header.parq-mobile-header>nav{display:flex;flex-wrap:wrap;width:100%;position:static;max-height:none;box-shadow:none;padding:0;gap:6px;border:0}header.parq-mobile-header>nav .mobile-home-link{display:block}}</style></noscript>
@@ -210,7 +219,7 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
       <p class="hero-copy" style="margin-top:14px">O treino deve enquadrar-se na sua rotina, em conjunto com a alimentação, o sono e o descanso.</p>
       <div class="hero-actions">
         <a class="btn-primary" href="./#avaliacao">Marcar avaliação →</a>
-        <a class="btn-secondary" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20esclarecer-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        <a class="btn-secondary" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Pode%20esclarecer-me%3F" target="_blank" rel="noopener">Falar no WhatsApp</a>
       </div>
       <div class="quick-facts">
         <div class="fact"><small>Experiência</small><b>+8 anos no projeto</b></div>
@@ -300,14 +309,14 @@ nav a.active{color:var(--blue);position:relative}nav a.active:after{content:"";p
 
 <section class="cta-band" aria-labelledby="avaliacao-titulo">
   <div class="cta-band-wrap">
-    <div><h2 id="avaliacao-titulo">Marque a sua <span>avaliação.</span></h2><p>Avaliamos a sua condição física e definimos o plano de treino mais adequado para si.</p></div>
+    <div><h2 id="avaliacao-titulo">Marque a sua <span>avaliação.</span></h2><p>A avaliação permite definir o plano de treino mais adequado para si.</p></div>
     <a class="btn-primary" href="./#avaliacao">Marcar avaliação →</a>
   </div>
 </section>
 </main>
 <footer class="parq-footer" aria-label="Rodapé do site"><div class="parq-footer-grid"><div><a class="parq-footer-brand" href="./">ParQ <b>Home &amp; PT</b></a><p><strong>Força e capacidade física</strong><br>Treino ao ar livre e ao domicílio.</p></div><nav class="footer-nav" aria-label="Explorar o site"><h2>Explorar</h2><a href="./">Página inicial</a><a href="./sobre.html">Sobre mim</a><a href="./#avaliacao">Marcar avaliação</a></nav><div><h2>Contactos</h2><address><a href="mailto:fitparq@gmail.com">✉ fitparq@gmail.com</a><a href="tel:+351911720761">☎ Ligar · +351 911 720 761</a><a href="https://wa.me/351911720761" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a><a href="https://www.facebook.com/FitnessParQ/" target="_blank" rel="noopener noreferrer">Facebook ↗</a><a href="https://www.instagram.com/fitness_parq/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></address></div><nav class="footer-nav" aria-label="Informações legais"><h2>Informações legais</h2><a href="./privacidade.html">Política de privacidade</a><a href="./cookies.html">Política de cookies</a></nav></div><div class="parq-footer-bottom">© 2026 ParQ Home &amp; PT · Todos os direitos reservados.</div></footer>
 
-<a class="whatsapp-float" id="whatsappCta" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Podem%20esclarecer-me%3F" target="_blank" rel="noopener" aria-label="Contactar a ParQ Home &amp; PT por WhatsApp" title="WhatsApp">
+<a class="whatsapp-float" id="whatsappCta" href="https://wa.me/351911720761?text=Ol%C3%A1!%20Estou%20no%20site%20da%20ParQ%20Home%20%26%20PT%20e%20queria%20esclarecer%20uma%20d%C3%BAvida%20sobre%20os%20treinos.%20Pode%20esclarecer-me%3F" target="_blank" rel="noopener" aria-label="Contactar a ParQ Home &amp; PT por WhatsApp" title="WhatsApp">
   <svg viewBox="0 0 32 32" aria-hidden="true">
     <path fill="currentColor" d="M16.04 3C9.39 3 4 8.29 4 14.82c0 2.26.65 4.46 1.88 6.35L4.65 28l7.02-1.82a12.17 12.17 0 0 0 4.36.8h.01c6.64 0 12.04-5.3 12.04-11.82C28.08 8.64 22.68 3 16.04 3Zm0 21.97h-.01a10.1 10.1 0 0 1-4.1-.85l-.29-.12-4.16 1.08.89-4.04-.19-.31a9.82 9.82 0 0 1-1.52-5.24C6.66 9.98 10.87 5.5 16.05 5.5c5.18 0 9.39 4.48 9.39 9.99 0 5.5-4.22 9.48-9.4 9.48Zm5.15-7.22c-.28-.14-1.65-.8-1.9-.9-.26-.09-.44-.14-.63.14-.18.28-.72.9-.88 1.08-.16.19-.32.21-.6.07-.28-.14-1.18-.43-2.25-1.37-.83-.72-1.39-1.62-1.55-1.9-.16-.28-.02-.43.12-.57.13-.12.28-.32.42-.48.14-.16.19-.28.28-.47.09-.19.05-.35-.02-.49-.07-.14-.63-1.49-.86-2.04-.23-.54-.46-.46-.63-.47h-.54c-.19 0-.49.07-.74.35-.26.28-.98.94-.98 2.28 0 1.34 1 2.64 1.14 2.82.14.19 1.96 2.94 4.75 4.13.66.28 1.18.45 1.58.57.67.21 1.27.18 1.75.11.53-.08 1.65-.66 1.88-1.3.23-.63.23-1.18.16-1.3-.07-.11-.26-.18-.53-.32Z"/>
   </svg>
