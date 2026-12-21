@@ -323,6 +323,16 @@ body.modal-open{overflow:hidden}
 .points{list-style:none}.trust-card h3{font-size:18px;line-height:1.25;letter-spacing:normal;margin:0;color:#fff}.step .page-title{margin-top:4px}.step .page-title .service-heading{display:block;color:#d6e2f8;font-size:clamp(12px,1.2vw,15px);font-weight:550;letter-spacing:normal;line-height:1.25}.step .page-title .hero-heading{display:block;color:#fff;margin-top:18px}.hero-heading em{font-style:normal;color:var(--cyan)}@media(max-width:900px){.step .page-title .hero-heading{margin-top:12px}}@media(max-width:520px){.step .page-title .hero-heading{margin-top:10px}}
 /* Without JS or when reduced motion is requested, all benefit sections stay readable. */
 html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{position:relative;top:0;height:auto;padding:60px clamp(22px,6vw,80px) 84px}html:not(.sim-enhanced) .sim-stick::after{background:rgba(5,6,93,.7)}html:not(.sim-enhanced) .copy{position:relative;inset:auto;transform:none;width:min(760px,100%);height:auto;display:grid;gap:40px}html:not(.sim-enhanced) .step{position:relative;inset:auto;opacity:1;transform:none}html:not(.sim-enhanced) .simulator,html:not(.sim-enhanced) .rail,html:not(.sim-enhanced) .bar,html:not(.sim-enhanced) .mode-pill,html:not(.sim-enhanced) .scroll-hint{display:none}html:not(.sim-enhanced) .point:nth-child(3){display:flex}.eval-note a{text-decoration:underline;color:var(--blue)}
+/* Alinhamento e ergonomia do formulário de avaliação */
+.eval-form{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;column-gap:14px;row-gap:16px}
+.eval-field{min-width:0;gap:7px;align-self:stretch}
+.eval-field label{font-size:12px;line-height:1.35}
+.eval-field input,.eval-field select{display:block;min-width:0;max-width:100%;margin-top:auto;height:48px;min-height:48px;box-sizing:border-box}
+.eval-field input:focus,.eval-field select:focus{box-shadow:none;border-color:var(--blue)}
+.eval-field input:focus-visible,.eval-field select:focus-visible{outline:2px solid #087d68;outline-offset:2px}
+.eval-field input[type="date"]{min-inline-size:0}
+.eval-note{font-size:11px;color:#65708d}
+@media(max-width:520px){.eval-form{grid-template-columns:minmax(0,1fr);gap:12px}.eval-field input,.eval-field select{font-size:16px}.eval-panel{max-height:88dvh;overscroll-behavior:contain}.eval-note{font-size:11px}}
 </style>
 <link rel="stylesheet" href="./assets/footer.css">
 <noscript><style>@media(max-width:1100px){header.parq-mobile-header{height:auto;position:relative;display:flex;flex-wrap:wrap;padding:12px 14px}header.parq-mobile-header .mobile-menu-toggle{display:none}header.parq-mobile-header>nav{display:flex;flex-wrap:wrap;width:100%;position:static;max-height:none;box-shadow:none;padding:0;gap:6px;border:0}header.parq-mobile-header>nav .mobile-home-link{display:block}}</style></noscript>
@@ -576,7 +586,7 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
         <input id="evalEmail" name="email" type="email" autocomplete="email" maxlength="254" placeholder="nome@email.pt">
       </div>
       <div class="eval-field">
-        <label for="evalPreference">Qual o horário de contacto da sua preferência? <span>(opcional)</span></label>
+        <label for="evalPreference">Horário de contacto <span>(opcional)</span></label>
         <select id="evalPreference" name="contact_preference">
           <option value="">Sem preferência</option>
           <option value="manha">Manhã</option>
@@ -586,7 +596,7 @@ html:not(.sim-enhanced) .sim{height:auto}html:not(.sim-enhanced) .sim-stick{posi
         </select>
       </div>
       <div class="eval-field">
-        <label for="evalDate">Data preferencial <span>(opcional)</span></label>
+        <label for="evalDate">Data preferida <span>(opcional)</span></label>
         <input id="evalDate" name="preferred_date" type="date">
       </div>
 
